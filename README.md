@@ -29,6 +29,8 @@ I requested complete smoke tests for both configurations. The 3.2.1 release reco
 
 ## When a correct update spoiled the reveal
 
+[Read the defect report and acceptance criteria](delivery.md)
+
 A roster refresh could give away a pick while the TV was still loading the player's photo. Even a change to the remaining count or the team on the clock could signal the result early.
 
 The fix kept the previous board visible until the reveal finished. A regression test simulated a slow photo and a second refresh during the wait. It also checked that opening the display mid-draft showed the current board without replaying the last pick.
@@ -47,4 +49,4 @@ Independent project, 2026. This case study draws on project requests, release no
 
 Part of [Ethan Maynor's portfolio](https://github.com/emaynor-hub) in AI workflow automation and business process improvement.
 
-[Sales Intelligence](https://github.com/emaynor-hub/ats-sales-intelligence) · [Renovation Estimate to Bid](https://github.com/emaynor-hub/renovation-estimate-to-bid) · [Career & Résumé Studio](https://github.com/emaynor-hub/career-resume-studio)
+[Sales Intelligence](https://github.com/emaynor-hub/sales-intelligence) · [Renovation Estimate to Bid](https://github.com/emaynor-hub/renovation-estimate-to-bid) · [Career & Résumé Studio](https://github.com/emaynor-hub/career-resume-studio)
