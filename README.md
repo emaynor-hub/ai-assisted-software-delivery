@@ -42,3 +42,9 @@ Run `node --test draft.test.cjs` with Node.js 20 or later. The example uses fict
 ## Scope and evidence
 
 Independent project, 2026. This case study draws on project requests, release notes and regression tests through version 4.4.7. The application also covered player assessments, pairings and scoring. The public example is a simplified reconstruction for review. The original application, participant records and deployment details remain private.
+
+## More of my work
+
+Part of [Ethan Maynor's portfolio](https://github.com/emaynor-hub) in AI workflow automation and business process improvement.
+
+[ATS Sales Intelligence](https://github.com/emaynor-hub/ats-sales-intelligence) · [Renovation Estimate to Bid](https://github.com/emaynor-hub/renovation-estimate-to-bid) · [Career & Résumé Studio](https://github.com/emaynor-hub/career-resume-studio)
