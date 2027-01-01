@@ -35,3 +35,23 @@ A frontend rollback restores code. It cannot restore player selections stored in
 ## Evidence boundaries
 
 The private project contained ten automated test files at review. The historical TV checks ran rendering functions with a simulated document. Full browser testing of every pick, current uptime and event-day usage are outside the available evidence. The tests here illustrate selected rules independently of the original system.
+
+## Defect report • Early pick disclosure
+
+**Reproduction.** Start with the previous board displayed. Submit a pick, delay the photo and let another refresh arrive. A premature roster change can give away the selection before the announcement.
+
+**Acceptance rule.** The roster, remaining count and team on the clock stay together. Publish all three after the reveal finishes. Initial page load must show the current board immediately.
+
+| Requirement | Public exercise | Historical application evidence |
+|---|---|---|
+| Assigned leaders cannot be drafted | Reject each leader and repeat pick | 3.2.1 draft simulations |
+| Both rosters reach eight | 12, 13 and 14 picks | 12 and 14 picks documented |
+| No early disclosure | Delay promises and check event order | 4.4.6 display regression |
+
+## Example instruction for an AI coding assistant
+
+Reconstructed from the delivery constraints, with private details removed.
+
+> Preserve draft selections and the current layout. Reproduce the race before editing. Separate the incoming state from the displayed state. Check delayed photos, concurrent refreshes, initial load and missing data. Use isolated fixtures or transactions that roll back. Return the changed files, test evidence and any untested paths. Record the release against its commit and verify deployment separately.
+
+The [public tests](draft.test.cjs) simulate the event sequence. They do not exercise a browser or the private application.
